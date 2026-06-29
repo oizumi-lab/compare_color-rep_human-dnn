@@ -42,7 +42,7 @@ Each acquisition script (steps 1–3) saves a "model dictionary" (a `.pickle`) i
 
 **3. DNN embeddings.** Run the scripts in `acquiring_embeddings_from_DNNs/` (`CLIP_models/`, `Supervised_models/`) to extract layer-wise DNN embeddings.
 
-- For the CLIP models, first run `create_monotone_images.py` / `create_monotone_images_RGB4096.py` to generate the solid-color input images that the `dict_CLIP_*` scripts read.
+- For the CLIP models, first run `create_monotone_images.py` / `create_monotone_images_RGB4096.py` to generate the input images that the `dict_CLIP_*` scripts read.
 - The MAE (self-supervised) embeddings are already provided under `results/model_dictionaries/`. To regenerate them yourself, use the official MAE repository: <https://github.com/facebookresearch/mae>
 
 **4. RDMs and MDS visualization.** Run the `visualize_*` scripts in `compute_gwot/` to compute each representation's RDM and visualize it with MDS.
